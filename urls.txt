@@ -1,0 +1,6 @@
+# Paste one public GitHub repository URL per line.
+# Examples (uncomment only if you want these payloads):
+# https://github.com/OWNER/REPO
+# https://github.com/OWNER/REPO | *base*11.00*.elf
+# https://github.com/OWNER/REPO/releases/latest
+# https://github.com/OWNER/REPO/releases/download/v1.0/payload.elf
