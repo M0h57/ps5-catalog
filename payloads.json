@@ -55,6 +55,17 @@
       "category": "My GitHub Payloads",
       "checksum": "3986700ed0f2f93c126f06966ba0c128b685026a0ca58cc7018484d73ded8bbd",
       "source": "https://github.com/seregonwar/PBS-Payload"
+    },
+    {
+      "id": "quer3q-kraken-mount-84af496ff6",
+      "name": "kraken-mount",
+      "filename": "kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.3/kraken-mount.elf",
+      "description": "GitHub release from quer3q/kraken-mount. Check firmware compatibility before installing.",
+      "version": "v0.4.3",
+      "category": "My GitHub Payloads",
+      "checksum": "36cd0ce5c1e1be00ffaa78593dd3d073d86fa1ccbddc713ed95c36dd9587339a",
+      "source": "https://github.com/quer3q/kraken-mount"
     }
   ]
 }
