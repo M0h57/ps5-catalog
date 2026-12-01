@@ -6,4 +6,4 @@
 # https://github.com/OWNER/REPO/releases/download/v1.0/payload.elf
 https://github.com/HSgod/ps5-fpsunlocker-gta6
 https://github.com/gangouskhan/gk-lpz
-https://github.com/Swordpdf/ps5-mvfg
+https://github.com/Swordpdf/ps5-mvfg | auto-baseps5.elf
