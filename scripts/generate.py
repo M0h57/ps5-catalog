@@ -15,8 +15,11 @@ MAX_BYTES = 128 * 1024 * 1024
 
 def parse_line(line):
     parts = [p.strip() for p in line.split("|")]
-    if len(parts) > 2 or not parts[0]:
-        raise ValueError("Use URL or URL | filename-glob")
+    if len(parts) > 3 or not parts[0]:
+        raise ValueError("Use URL | filename-glob | prerelease (optional)")
+    channel = parts[2].lower() if len(parts) == 3 else "stable"
+    if channel not in ("stable", "prerelease"):
+        raise ValueError("Channel must be stable or prerelease")
     u = urlsplit(parts[0])
     p = [unquote(s) for s in u.path.strip("/").split("/")]
     if u.scheme != "https" or u.netloc.lower() != "github.com" or len(p) < 2:
@@ -27,7 +30,7 @@ def parse_line(line):
     if not all(re.fullmatch(r"[A-Za-z0-9_.-]+", s) and s not in (".", "..") for s in (owner, repo)):
         raise ValueError("Invalid repository name")
     tail = p[2:]
-    selector = parts[1] if len(parts) == 2 else ""
+    selector = parts[1] if len(parts) >= 2 else ""
     if tail and tail not in (["releases"], ["releases", "latest"]):
         if len(tail) >= 3 and tail[:2] == ["releases", "tag"]:
             pass
@@ -40,7 +43,7 @@ def parse_line(line):
     base = re.sub(r"[^a-z0-9-]+", "-", f"{owner}-{repo}".lower()).strip("-")
     identity = f"{owner.lower()}/{repo.lower()}|{selector.lower()}"
     pid = f"{base[:52]}-{hashlib.sha256(identity.encode()).hexdigest()[:10]}"
-    return owner, repo, selector, pid
+    return owner, repo, selector, pid, channel
 
 def api(path):
     headers = {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "personal-ps5-catalog"}
@@ -84,10 +87,17 @@ def checksum(asset):
         raise ValueError("Download size does not match metadata")
     return h.hexdigest()
 
-def build_entry(owner, repo, selector, pid):
-    release = api(f"/repos/{owner}/{repo}/releases/latest")
-    if release.get("draft") or release.get("prerelease"):
-        raise ValueError("Latest release is not stable")
+def build_entry(owner, repo, selector, pid, channel="stable"):
+    if channel == "prerelease":
+        releases = api(f"/repos/{owner}/{repo}/releases?per_page=100")
+        published = [r for r in releases if not r.get("draft") and r.get("published_at")]
+        if not published:
+            raise ValueError("No published releases")
+        release = max(published, key=lambda r: (r["published_at"], r.get("id", 0)))
+    else:
+        release = api(f"/repos/{owner}/{repo}/releases/latest")
+        if release.get("draft") or release.get("prerelease"):
+            raise ValueError("Latest release is not stable")
     asset = select_asset(release.get("assets", []), selector)
     tag = release.get("tag_name")
     if not tag:
@@ -111,12 +121,12 @@ def main():
             except ValueError as exc:
                 raise ValueError(f"urls.txt line {i}: {exc}") from exc
     entries, messages, seen = [], [], set()
-    for owner, repo, selector, pid in configs:
+    for owner, repo, selector, pid, channel in configs:
         if pid in seen:
             continue
         seen.add(pid)
         try:
-            entry = build_entry(owner, repo, selector, pid)
+            entry = build_entry(owner, repo, selector, pid, channel)
             entries.append(entry)
             messages.append(f'OK: {owner}/{repo} -> {entry["filename"]} ({entry["version"]})')
         except Exception as exc:
