@@ -1,4 +1,27 @@
 {
   "name": "My PS5 Payloads",
-  "payloads": []
+  "payloads": [
+    {
+      "id": "hsgod-ps5-fpsunlocker-gta6-e801436ad0",
+      "name": "ps5-fpsunlocker-gta6",
+      "filename": "GTAVI.UnlockFPS_v1.30.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.30/GTAVI.UnlockFPS_v1.30.elf",
+      "description": "GitHub release from HSgod/ps5-fpsunlocker-gta6. Check firmware compatibility before installing.",
+      "version": "v1.30",
+      "category": "My GitHub Payloads",
+      "checksum": "bd29e3fda4bad8d009454e6490350ad32db6410a3f77d6514d9e242d6df10dd0",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6"
+    },
+    {
+      "id": "gangouskhan-gk-lpz-a51f96889b",
+      "name": "gk-lpz",
+      "filename": "gk-lpz.elf",
+      "url": "https://github.com/gangouskhan/gk-lpz/releases/download/v0.6/gk-lpz.elf",
+      "description": "GitHub release from gangouskhan/gk-lpz. Check firmware compatibility before installing.",
+      "version": "v0.6",
+      "category": "My GitHub Payloads",
+      "checksum": "c46c4b3c19de9b44cdc90e73d85912127b5aac79507490fd96aea9f087697e79",
+      "source": "https://github.com/gangouskhan/gk-lpz"
+    }
+  ]
 }
