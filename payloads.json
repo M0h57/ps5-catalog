@@ -44,6 +44,17 @@
       "category": "My GitHub Payloads",
       "checksum": "d29cb6e283ec9a23baefe02696c6885bccea960e841141611678450d0ed64d06",
       "source": "https://github.com/ZiZc3/VI-Patch"
+    },
+    {
+      "id": "seregonwar-pbs-payload-946ad8b100",
+      "name": "PBS-Payload (*-ps5.elf)",
+      "filename": "PBS-Payload-0.4.0-beta.11-ps5.elf",
+      "url": "https://github.com/seregonwar/PBS-Payload/releases/download/v0.4.0-beta.11/PBS-Payload-0.4.0-beta.11-ps5.elf",
+      "description": "GitHub release from seregonwar/PBS-Payload. Check firmware compatibility before installing.",
+      "version": "v0.4.0-beta.11",
+      "category": "My GitHub Payloads",
+      "checksum": "3986700ed0f2f93c126f06966ba0c128b685026a0ca58cc7018484d73ded8bbd",
+      "source": "https://github.com/seregonwar/PBS-Payload"
     }
   ]
 }
