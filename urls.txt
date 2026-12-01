@@ -7,4 +7,4 @@
 https://github.com/HSgod/ps5-fpsunlocker-gta6
 https://github.com/gangouskhan/gk-lpz
 https://github.com/Swordpdf/ps5-mvfg | auto-baseps5.elf
-https://github.com/ZiZc3/VI-Patch
+https://github.com/ZiZc3/VI-Patch | vi-patch.elf
