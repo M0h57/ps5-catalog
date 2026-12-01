@@ -33,6 +33,17 @@
       "category": "My GitHub Payloads",
       "checksum": "c4953dafd1d88e18df0a55b606d9177b4177f5838422706991467ec4fa79be20",
       "source": "https://github.com/Swordpdf/ps5-mvfg"
+    },
+    {
+      "id": "zizc3-vi-patch-8f8150e3a8",
+      "name": "VI-Patch",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.8/vi-patch.elf",
+      "description": "GitHub release from ZiZc3/VI-Patch. Check firmware compatibility before installing.",
+      "version": "v1.8",
+      "category": "My GitHub Payloads",
+      "checksum": "d29cb6e283ec9a23baefe02696c6885bccea960e841141611678450d0ed64d06",
+      "source": "https://github.com/ZiZc3/VI-Patch"
     }
   ]
 }
