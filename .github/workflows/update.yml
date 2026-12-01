@@ -7,7 +7,7 @@ on:
       - scripts/generate.py
       - .github/workflows/update.yml
   schedule:
-    - cron: '23 */2 * * *'
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
