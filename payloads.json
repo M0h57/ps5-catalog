@@ -38,11 +38,11 @@
       "id": "zizc3-vi-patch-5fd289b021",
       "name": "VI-Patch (vi-patch.elf)",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.8/vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9/vi-patch.elf",
       "description": "GitHub release from ZiZc3/VI-Patch. Check firmware compatibility before installing.",
-      "version": "v1.8",
+      "version": "v1.9",
       "category": "My GitHub Payloads",
-      "checksum": "d29cb6e283ec9a23baefe02696c6885bccea960e841141611678450d0ed64d06",
+      "checksum": "42d1d52c60ed69eb5b3e9470e4635f28bd6ab51d18975e0fa9d2dbb1c3e48994",
       "source": "https://github.com/ZiZc3/VI-Patch"
     },
     {
@@ -66,6 +66,17 @@
       "category": "My GitHub Payloads",
       "checksum": "36cd0ce5c1e1be00ffaa78593dd3d073d86fa1ccbddc713ed95c36dd9587339a",
       "source": "https://github.com/quer3q/kraken-mount"
+    },
+    {
+      "id": "disco-trooper-hush-72c41ba486",
+      "name": "hush",
+      "filename": "hush.elf",
+      "url": "https://github.com/disco-trooper/hush/releases/download/v1.1.1/hush.elf",
+      "description": "GitHub release from disco-trooper/hush. Check firmware compatibility before installing.",
+      "version": "v1.1.1",
+      "category": "My GitHub Payloads",
+      "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
+      "source": "https://github.com/disco-trooper/hush"
     }
   ]
 }
