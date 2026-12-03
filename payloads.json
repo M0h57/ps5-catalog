@@ -38,11 +38,11 @@
       "id": "zizc3-vi-patch-5fd289b021",
       "name": "VI-Patch (vi-patch.elf)",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.2/vi-patch.elf",
       "description": "GitHub release from ZiZc3/VI-Patch. Check firmware compatibility before installing.",
-      "version": "v1.9.1",
+      "version": "v1.9.2",
       "category": "My GitHub Payloads",
-      "checksum": "38334bccd19fa12fe86b430b41873c0c635ec558c51f3ff53f03a487fa48eb2b",
+      "checksum": "5b03645fd5d0e152eca5b7cb4bb81b2ab3fa55af9f99ce4ed5082aeacc97ad05",
       "source": "https://github.com/ZiZc3/VI-Patch"
     },
     {
@@ -77,6 +77,17 @@
       "category": "My GitHub Payloads",
       "checksum": "e58045cc39bb2301a4966e3c043eb75cabc45a0e5e39bb09b0b4151f57767f78",
       "source": "https://github.com/disco-trooper/hush"
+    },
+    {
+      "id": "amithm3-amalgam-e732b0afa9",
+      "name": "amalgam",
+      "filename": "amalgam.elf",
+      "url": "https://github.com/amithm3/amalgam/releases/download/v0.10.5/amalgam.elf",
+      "description": "GitHub release from amithm3/amalgam. Check firmware compatibility before installing.",
+      "version": "v0.10.5",
+      "category": "My GitHub Payloads",
+      "checksum": "ec5f33884577b47f48745a357257669074ff293c83a6e2760063c3a85473c2bf",
+      "source": "https://github.com/amithm3/amalgam"
     }
   ]
 }
