@@ -27,11 +27,11 @@
       "id": "swordpdf-ps5-mvfg-6b3c5b238a",
       "name": "ps5-mvfg (auto-baseps5.elf)",
       "filename": "auto-baseps5.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.7/auto-baseps5.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/auto-baseps5.elf",
       "description": "GitHub release from Swordpdf/ps5-mvfg. Check firmware compatibility before installing.",
-      "version": "v0.7",
+      "version": "v0.8",
       "category": "My GitHub Payloads",
-      "checksum": "1c899dbab2fe525d15b5d98bbb2ca6e1769c480b2cc2e320a4c9db4f4dca8cfd",
+      "checksum": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4",
       "source": "https://github.com/Swordpdf/ps5-mvfg"
     },
     {
