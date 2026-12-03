@@ -11,3 +11,4 @@ https://github.com/ZiZc3/VI-Patch | vi-patch.elf
 https://github.com/seregonwar/PBS-Payload/releases | *-ps5.elf | prerelease
 https://github.com/quer3q/kraken-mount
 https://github.com/disco-trooper/hush
+https://github.com/amithm3/amalgam
