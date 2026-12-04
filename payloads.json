@@ -4,12 +4,12 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6-e801436ad0",
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "GTAVI.UnlockFPS_v1.32.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.32/GTAVI.UnlockFPS_v1.32.elf",
+      "filename": "ViceTuner_v2.0.0.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.0.0/ViceTuner_v2.0.0.elf",
       "description": "GitHub release from HSgod/ps5-fpsunlocker-gta6. Check firmware compatibility before installing.",
-      "version": "v1.32",
+      "version": "v2.0.0",
       "category": "My GitHub Payloads",
-      "checksum": "4bd91739f26f1ac02bd8ca89ff2daccf1131e7b15ef500e7b3c8a62bde320992",
+      "checksum": "a1053262b03730a0854be070f61cda08379a4201955bb2c2e248714b1ccfaba5",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6"
     },
     {
@@ -82,11 +82,11 @@
       "id": "amithm3-amalgam-e732b0afa9",
       "name": "amalgam",
       "filename": "amalgam.elf",
-      "url": "https://github.com/amithm3/amalgam/releases/download/v0.10.5/amalgam.elf",
+      "url": "https://github.com/amithm3/amalgam/releases/download/v0.10.6/amalgam.elf",
       "description": "GitHub release from amithm3/amalgam. Check firmware compatibility before installing.",
-      "version": "v0.10.5",
+      "version": "v0.10.6",
       "category": "My GitHub Payloads",
-      "checksum": "ec5f33884577b47f48745a357257669074ff293c83a6e2760063c3a85473c2bf",
+      "checksum": "1090cdc4033a7cfd6c673b8903ce14490814a0823955a61c34c24b6fe0cce6c5",
       "source": "https://github.com/amithm3/amalgam"
     }
   ]
