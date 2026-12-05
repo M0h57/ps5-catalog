@@ -24,14 +24,14 @@
       "source": "https://github.com/gangouskhan/gk-lpz"
     },
     {
-      "id": "swordpdf-ps5-mvfg-6b3c5b238a",
-      "name": "ps5-mvfg (auto-baseps5.elf)",
-      "filename": "auto-baseps5.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/auto-baseps5.elf",
+      "id": "swordpdf-ps5-mvfg-7090e8740a",
+      "name": "ps5-mvfg (auto-mvfg120.elf)",
+      "filename": "auto-mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
       "description": "GitHub release from Swordpdf/ps5-mvfg. Check firmware compatibility before installing.",
-      "version": "v0.8",
+      "version": "v0.9",
       "category": "My GitHub Payloads",
-      "checksum": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4",
+      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
       "source": "https://github.com/Swordpdf/ps5-mvfg"
     },
     {
