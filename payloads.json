@@ -38,11 +38,11 @@
       "id": "zizc3-vi-patch-5fd289b021",
       "name": "VI-Patch (vi-patch.elf)",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.3/vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.4/vi-patch.elf",
       "description": "GitHub release from ZiZc3/VI-Patch. Check firmware compatibility before installing.",
-      "version": "v1.9.3",
+      "version": "v1.9.4",
       "category": "My GitHub Payloads",
-      "checksum": "9fb302a38c32588ff5083003ebeb36ad40faf430c384559030e122536cbc7727",
+      "checksum": "83bad0e843b0e7c51c29f0db70717458ac89df8f65ba44a0af748b40432d84b3",
       "source": "https://github.com/ZiZc3/VI-Patch"
     },
     {
