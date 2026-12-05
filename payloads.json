@@ -88,6 +88,17 @@
       "category": "My GitHub Payloads",
       "checksum": "1090cdc4033a7cfd6c673b8903ce14490814a0823955a61c34c24b6fe0cce6c5",
       "source": "https://github.com/amithm3/amalgam"
+    },
+    {
+      "id": "abasow-onix-hub-29fc1578db",
+      "name": "onix-hub",
+      "filename": "onix-hub.elf",
+      "url": "https://github.com/abasow/onix-hub/releases/download/v18/onix-hub.elf",
+      "description": "GitHub release from abasow/onix-hub. Check firmware compatibility before installing.",
+      "version": "v18",
+      "category": "My GitHub Payloads",
+      "checksum": "a7d726767f8e275ae1dc55cf60c3df6b89549b76b70594fe3b62cf9f2da77768",
+      "source": "https://github.com/abasow/onix-hub"
     }
   ]
 }
