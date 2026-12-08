@@ -99,6 +99,28 @@
       "category": "My GitHub Payloads",
       "checksum": "a7d726767f8e275ae1dc55cf60c3df6b89549b76b70594fe3b62cf9f2da77768",
       "source": "https://github.com/abasow/onix-hub"
+    },
+    {
+      "id": "windystrife-ps5-mvfg-fsr4-3320f378aa",
+      "name": "ps5-mvfg-fsr4",
+      "filename": "ps5-fg-f4x.elf",
+      "url": "https://github.com/windystrife/ps5-mvfg-fsr4/releases/download/fsr4-f4x-20261207/ps5-fg-f4x.elf",
+      "description": "GitHub release from windystrife/ps5-mvfg-fsr4. Check firmware compatibility before installing.",
+      "version": "fsr4-f4x-20261207",
+      "category": "My GitHub Payloads",
+      "checksum": "9b7d32b3c6bcbd8bdfb04b9c509c6445a200c8e8f0b3865652f841005c005606",
+      "source": "https://github.com/windystrife/ps5-mvfg-fsr4"
+    },
+    {
+      "id": "windystrife-onionhen-mod-4567697393",
+      "name": "onionhen-mod",
+      "filename": "onionhen-mod-20261207g.elf",
+      "url": "https://github.com/windystrife/onionhen-mod/releases/download/v2026.12.07g/onionhen-mod-20261207g.elf",
+      "description": "GitHub release from windystrife/onionhen-mod. Check firmware compatibility before installing.",
+      "version": "v2026.12.07g",
+      "category": "My GitHub Payloads",
+      "checksum": "91614f5317d8d9b5aabf59ce933a7c1ab1426f91b77b19b0839f3e9e9d4cdd62",
+      "source": "https://github.com/windystrife/onionhen-mod"
     }
   ]
 }
