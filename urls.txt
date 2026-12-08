@@ -13,3 +13,5 @@ https://github.com/quer3q/kraken-mount
 https://github.com/disco-trooper/hush
 https://github.com/amithm3/amalgam
 https://github.com/abasow/onix-hub
+https://github.com/windystrife/ps5-mvfg-fsr4
+https://github.com/windystrife/onionhen-mod
