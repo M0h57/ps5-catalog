@@ -15,3 +15,4 @@ https://github.com/amithm3/amalgam
 https://github.com/abasow/onix-hub
 https://github.com/windystrife/ps5-mvfg-fsr4
 https://github.com/windystrife/onionhen-mod
+https://github.com/ItsJokerZz/nexHEN | nexHEN-PS5.elf
