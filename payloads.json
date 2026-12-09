@@ -4,12 +4,12 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6-e801436ad0",
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "ViceTuner_v2.1.1.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.1/ViceTuner_v2.1.1.elf",
+      "filename": "ViceTuner_v2.2.0.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.2.0/ViceTuner_v2.2.0.elf",
       "description": "GitHub release from HSgod/ps5-fpsunlocker-gta6. Check firmware compatibility before installing.",
-      "version": "v2.1.1",
+      "version": "v2.2.0",
       "category": "My GitHub Payloads",
-      "checksum": "8378200a9e42f173d530dd6a0f5ba1970518712f2a8f32e0c2dc1cb53661e639",
+      "checksum": "8a3ddf04cc24740feee3da2be12aae299b74ce308fcb3d97ab1fde409b9d9b46",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6"
     },
     {
@@ -121,6 +121,17 @@
       "category": "My GitHub Payloads",
       "checksum": "91614f5317d8d9b5aabf59ce933a7c1ab1426f91b77b19b0839f3e9e9d4cdd62",
       "source": "https://github.com/windystrife/onionhen-mod"
+    },
+    {
+      "id": "itsjokerzz-nexhen-f1159d063f",
+      "name": "nexHEN (nexHEN-PS5.elf)",
+      "filename": "nexHEN-PS5.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.00/nexHEN-PS5.elf",
+      "description": "GitHub release from ItsJokerZz/nexHEN. Check firmware compatibility before installing.",
+      "version": "v1.00",
+      "category": "My GitHub Payloads",
+      "checksum": "197bf3959d973f1b159c1b3acb9f00dd98e0657864d4c19a592304fd994077b0",
+      "source": "https://github.com/ItsJokerZz/nexHEN"
     }
   ]
 }
