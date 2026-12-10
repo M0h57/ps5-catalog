@@ -126,11 +126,11 @@
       "id": "itsjokerzz-nexhen-f1159d063f",
       "name": "nexHEN (nexHEN-PS5.elf)",
       "filename": "nexHEN-PS5.elf",
-      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.00/nexHEN-PS5.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.05/nexHEN-PS5.elf",
       "description": "GitHub release from ItsJokerZz/nexHEN. Check firmware compatibility before installing.",
-      "version": "v1.00",
+      "version": "v1.05",
       "category": "My GitHub Payloads",
-      "checksum": "197bf3959d973f1b159c1b3acb9f00dd98e0657864d4c19a592304fd994077b0",
+      "checksum": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1",
       "source": "https://github.com/ItsJokerZz/nexHEN"
     }
   ]
