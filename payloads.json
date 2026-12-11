@@ -4,12 +4,12 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6-e801436ad0",
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "ViceTuner_v2.2.0.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.2.0/ViceTuner_v2.2.0.elf",
+      "filename": "ViceTuner_v2.3.0.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.0/ViceTuner_v2.3.0.elf",
       "description": "GitHub release from HSgod/ps5-fpsunlocker-gta6. Check firmware compatibility before installing.",
-      "version": "v2.2.0",
+      "version": "v2.3.0",
       "category": "My GitHub Payloads",
-      "checksum": "8a3ddf04cc24740feee3da2be12aae299b74ce308fcb3d97ab1fde409b9d9b46",
+      "checksum": "61e41f3c9a4f1509611fc8e367fc96123b9d77dabb429dfbd9eb797cefe7ac63",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6"
     },
     {
