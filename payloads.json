@@ -60,11 +60,11 @@
       "id": "quer3q-kraken-mount-84af496ff6",
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.4/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
       "description": "GitHub release from quer3q/kraken-mount. Check firmware compatibility before installing.",
-      "version": "v0.4.4",
+      "version": "v0.4.5",
       "category": "My GitHub Payloads",
-      "checksum": "196d13b899063901ddad9fa0b9f571a6db9c363874feceb2bbada1ad7b91e820",
+      "checksum": "aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f",
       "source": "https://github.com/quer3q/kraken-mount"
     },
     {
