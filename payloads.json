@@ -103,12 +103,12 @@
     {
       "id": "windystrife-ps5-mvfg-fsr4-3320f378aa",
       "name": "ps5-mvfg-fsr4",
-      "filename": "ps5-fg-f4x.elf",
-      "url": "https://github.com/windystrife/ps5-mvfg-fsr4/releases/download/fsr4-f4x-20261207/ps5-fg-f4x.elf",
+      "filename": "ps5-fg-f7c.elf",
+      "url": "https://github.com/windystrife/ps5-mvfg-fsr4/releases/download/fsr4-f7c-20261213/ps5-fg-f7c.elf",
       "description": "GitHub release from windystrife/ps5-mvfg-fsr4. Check firmware compatibility before installing.",
-      "version": "fsr4-f4x-20261207",
+      "version": "fsr4-f7c-20261213",
       "category": "My GitHub Payloads",
-      "checksum": "9b7d32b3c6bcbd8bdfb04b9c509c6445a200c8e8f0b3865652f841005c005606",
+      "checksum": "8c0d47904fc623d8fa53721719f6e84cbfbab01a60a7f8d4350f4a9ce7fb4c62",
       "source": "https://github.com/windystrife/ps5-mvfg-fsr4"
     },
     {
