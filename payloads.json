@@ -4,12 +4,12 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6-e801436ad0",
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "ViceTuner_v2.3.2.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.2/ViceTuner_v2.3.2.elf",
+      "filename": "ViceTuner_v2.4.0.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
       "description": "GitHub release from HSgod/ps5-fpsunlocker-gta6. Check firmware compatibility before installing.",
-      "version": "v2.3.2",
+      "version": "v2.4.0",
       "category": "My GitHub Payloads",
-      "checksum": "530488763e8f0dcc3c4013d84cacf8d1ddac845cfe45d3b687cf53b81fb53fb4",
+      "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6"
     },
     {
@@ -103,12 +103,12 @@
     {
       "id": "windystrife-ps5-mvfg-fsr4-3320f378aa",
       "name": "ps5-mvfg-fsr4",
-      "filename": "ps5-fg-f7c.elf",
-      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/fsr4-f7c-20261213/ps5-fg-f7c.elf",
+      "filename": "ps5-fg-f8.elf",
+      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/fsr4-f8-20261217/ps5-fg-f8.elf",
       "description": "GitHub release from windystrife/ps5-mvfg-fsr4. Check firmware compatibility before installing.",
-      "version": "fsr4-f7c-20261213",
+      "version": "fsr4-f8-20261217",
       "category": "My GitHub Payloads",
-      "checksum": "91feaf6f6b4e79e63dd6322d3dc819aa92a6db5be421717fce4f7e0b7de26d14",
+      "checksum": "3c50786993299be1409e5507c9954109f98de59befc7f0ba9227be2c792af385",
       "source": "https://github.com/windystrife/ps5-mvfg-fsr4"
     },
     {
