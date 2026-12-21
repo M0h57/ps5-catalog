@@ -143,6 +143,17 @@
       "category": "My GitHub Payloads",
       "checksum": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d",
       "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5"
+    },
+    {
+      "id": "mugen741-peregrine-ps5-692ab9a3b6",
+      "name": "Peregrine-PS5 (Peregrine-*.elf)",
+      "filename": "Peregrine-1.1.elf",
+      "url": "https://github.com/mugen741/Peregrine-PS5/releases/download/v1.1/Peregrine-1.1.elf",
+      "description": "GitHub release from mugen741/Peregrine-PS5. Check firmware compatibility before installing.",
+      "version": "v1.1",
+      "category": "My GitHub Payloads",
+      "checksum": "bcf826c23b52a1916942c216473e092b2147f07cb8ab933263b3bf5eb7293ec4",
+      "source": "https://github.com/mugen741/Peregrine-PS5"
     }
   ]
 }
