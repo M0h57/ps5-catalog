@@ -108,7 +108,7 @@
       "description": "GitHub release from windystrife/ps5-mvfg-fsr4. Check firmware compatibility before installing.",
       "version": "v1.0.0",
       "category": "My GitHub Payloads",
-      "checksum": "9f2f118c01ebe27ff1a759c3122684d59df95ff0707fae3f041250a9cb457fe3",
+      "checksum": "a1f9216ba68a06be6af0c0767852184b9716e31ec3f2fef65e054606dc7a879f",
       "source": "https://github.com/windystrife/ps5-mvfg-fsr4"
     },
     {
@@ -132,6 +132,17 @@
       "category": "My GitHub Payloads",
       "checksum": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b",
       "source": "https://github.com/ItsJokerZz/nexHEN"
+    },
+    {
+      "id": "x-f1reball-x-hearbridge-ps5-2d4370cc0c",
+      "name": "HearBridge-PS5 (HearBridge-*.elf)",
+      "filename": "HearBridge-1.5.1.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf",
+      "description": "GitHub release from X-F1REBALL-X/HearBridge-PS5. Check firmware compatibility before installing.",
+      "version": "v1.5.1",
+      "category": "My GitHub Payloads",
+      "checksum": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5"
     }
   ]
 }
