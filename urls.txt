@@ -16,3 +16,4 @@ https://github.com/abasow/onix-hub
 https://github.com/windystrife/ps5-mvfg-fsr4
 https://github.com/windystrife/onionhen-mod
 https://github.com/ItsJokerZz/nexHEN | nexHEN-PS5.elf
+https://github.com/X-F1REBALL-X/HearBridge-PS5 | HearBridge-*.elf
