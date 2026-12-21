@@ -147,12 +147,12 @@
     {
       "id": "mugen741-peregrine-ps5-692ab9a3b6",
       "name": "Peregrine-PS5 (Peregrine-*.elf)",
-      "filename": "Peregrine-1.1.elf",
-      "url": "https://github.com/mugen741/Peregrine-PS5/releases/download/v1.1/Peregrine-1.1.elf",
+      "filename": "Peregrine-1.2.2.elf",
+      "url": "https://github.com/mugen741/Peregrine-PS5/releases/download/v.1.2.2/Peregrine-1.2.2.elf",
       "description": "GitHub release from mugen741/Peregrine-PS5. Check firmware compatibility before installing.",
-      "version": "v1.1",
+      "version": "v.1.2.2",
       "category": "My GitHub Payloads",
-      "checksum": "bcf826c23b52a1916942c216473e092b2147f07cb8ab933263b3bf5eb7293ec4",
+      "checksum": "5737b2c992298f3e4015c6ea7d985530975a2e208c74ae8d3504bbb1adf58b84",
       "source": "https://github.com/mugen741/Peregrine-PS5"
     }
   ]
