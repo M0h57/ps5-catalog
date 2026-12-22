@@ -4,12 +4,12 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6-e801436ad0",
       "name": "ps5-fpsunlocker-gta6",
-      "filename": "ViceTuner_v2.4.0.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
+      "filename": "ViceTuner_v2.4.1.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
       "description": "GitHub release from HSgod/ps5-fpsunlocker-gta6. Check firmware compatibility before installing.",
-      "version": "v2.4.0",
+      "version": "v2.4.1",
       "category": "My GitHub Payloads",
-      "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
+      "checksum": "18abbee9eb4b72bae6858fa64c327fb18b18f4cfc11ab6a722990c23c3c506f6",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6"
     },
     {
@@ -147,12 +147,12 @@
     {
       "id": "mugen741-peregrine-ps5-692ab9a3b6",
       "name": "Peregrine-PS5 (Peregrine-*.elf)",
-      "filename": "Peregrine-1.2.2.elf",
-      "url": "https://github.com/mugen741/Peregrine-PS5/releases/download/v.1.2.2/Peregrine-1.2.2.elf",
+      "filename": "Peregrine-1.3.0.elf",
+      "url": "https://github.com/mugen741/Peregrine-PS5/releases/download/1.3.0/Peregrine-1.3.0.elf",
       "description": "GitHub release from mugen741/Peregrine-PS5. Check firmware compatibility before installing.",
-      "version": "v.1.2.2",
+      "version": "1.3.0",
       "category": "My GitHub Payloads",
-      "checksum": "5737b2c992298f3e4015c6ea7d985530975a2e208c74ae8d3504bbb1adf58b84",
+      "checksum": "bd1e7dc1e2c2485c5062bbad84a0713b55d28ae105e2f48255203050510991b7",
       "source": "https://github.com/mugen741/Peregrine-PS5"
     }
   ]
