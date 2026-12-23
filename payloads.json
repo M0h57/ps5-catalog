@@ -103,12 +103,12 @@
     {
       "id": "windystrife-ps5-mvfg-fsr4-3320f378aa",
       "name": "ps5-mvfg-fsr4",
-      "filename": "ps5-vicefx-1.1.0.elf",
-      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.0/ps5-vicefx-1.1.0.elf",
+      "filename": "ps5-vicefx-1.1.1.elf",
+      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.1/ps5-vicefx-1.1.1.elf",
       "description": "GitHub release from windystrife/ps5-mvfg-fsr4. Check firmware compatibility before installing.",
-      "version": "v1.1.0",
+      "version": "v1.1.1",
       "category": "My GitHub Payloads",
-      "checksum": "375bbdec04a0f8e4f695a705dfff9c6d157305de6acba8ab9e8edde3fe9be6e4",
+      "checksum": "07734e8a01cb8efa04409abaf1ca3e3e709056989782c87aecd25b3b5dbc5fae",
       "source": "https://github.com/windystrife/ps5-mvfg-fsr4"
     },
     {
