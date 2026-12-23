@@ -114,12 +114,12 @@
     {
       "id": "windystrife-onionhen-mod-4567697393",
       "name": "onionhen-mod",
-      "filename": "onionhen-mod-20261207g.elf",
-      "url": "https://github.com/windystrife/onionhen-mod/releases/download/v2026.12.07g/onionhen-mod-20261207g.elf",
+      "filename": "onionhen-mod-20261223.elf",
+      "url": "https://github.com/windystrife/onionhen-mod/releases/download/v2026.12.23/onionhen-mod-20261223.elf",
       "description": "GitHub release from windystrife/onionhen-mod. Check firmware compatibility before installing.",
-      "version": "v2026.12.07g",
+      "version": "v2026.12.23",
       "category": "My GitHub Payloads",
-      "checksum": "91614f5317d8d9b5aabf59ce933a7c1ab1426f91b77b19b0839f3e9e9d4cdd62",
+      "checksum": "242b77492d0fbf193cd005f68ae879974906ca46455508ecbacdc8a754f235fd",
       "source": "https://github.com/windystrife/onionhen-mod"
     },
     {
