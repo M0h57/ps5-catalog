@@ -60,11 +60,11 @@
       "id": "quer3q-kraken-mount-84af496ff6",
       "name": "kraken-mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.1/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.2/kraken-mount.elf",
       "description": "GitHub release from quer3q/kraken-mount. Check firmware compatibility before installing.",
-      "version": "v0.6.1",
+      "version": "v0.6.2",
       "category": "My GitHub Payloads",
-      "checksum": "7fcc34278ff285a813abdcd068cf5b2e15a1fd6a97e9c808561ee6be7d0a640c",
+      "checksum": "ddad543c9ca071ec084b12cb677dc0f10804bccf965c09330f6bc3b9a203df84",
       "source": "https://github.com/quer3q/kraken-mount"
     },
     {
@@ -103,12 +103,12 @@
     {
       "id": "windystrife-ps5-mvfg-fsr4-3320f378aa",
       "name": "ps5-mvfg-fsr4",
-      "filename": "ps5-vicefx-1.0.0.elf",
-      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.0.0/ps5-vicefx-1.0.0.elf",
+      "filename": "ps5-vicefx-1.1.0.elf",
+      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.0/ps5-vicefx-1.1.0.elf",
       "description": "GitHub release from windystrife/ps5-mvfg-fsr4. Check firmware compatibility before installing.",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "category": "My GitHub Payloads",
-      "checksum": "a1f9216ba68a06be6af0c0767852184b9716e31ec3f2fef65e054606dc7a879f",
+      "checksum": "375bbdec04a0f8e4f695a705dfff9c6d157305de6acba8ab9e8edde3fe9be6e4",
       "source": "https://github.com/windystrife/ps5-mvfg-fsr4"
     },
     {
