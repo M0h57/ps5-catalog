@@ -136,12 +136,12 @@
     {
       "id": "x-f1reball-x-hearbridge-ps5-2d4370cc0c",
       "name": "HearBridge-PS5 (HearBridge-*.elf)",
-      "filename": "HearBridge-1.5.1.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf",
+      "filename": "HearBridge-1.5.2.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.2/HearBridge-1.5.2.elf",
       "description": "GitHub release from X-F1REBALL-X/HearBridge-PS5. Check firmware compatibility before installing.",
-      "version": "v1.5.1",
+      "version": "v1.5.2",
       "category": "My GitHub Payloads",
-      "checksum": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d",
+      "checksum": "bd7f28fd5338e79529e4af6367b894a827794ea8005a8cd2be9876f518dcd340",
       "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5"
     },
     {
